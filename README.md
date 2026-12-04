@@ -1,6 +1,6 @@
 # 📸 Düğün Foto Paylaşım
 
-Misafirlerin masadaki **QR kodu** okutup açtığı, telefonundan fotoğraf seçip yüklediği bir etkinlik sitesi. Yüklenen fotoğraflar bir **Telegram botu** üzerinden etkinlik grubuna **orijinal kalitede** düşer. Gruptaki herkes fotoğrafları anında görür ve HD olarak indirebilir.
+Misafirlerin masadaki **QR kodu** okutup açtığı, telefonundan fotoğraf seçip yüklediği bir etkinlik sitesi. Yüklenen fotoğraflar bir **Telegram botu** üzerinden yalnızca düğün sahiplerinin bulunduğu özel bir gruba **orijinal kalitede** düşer. Böylece çift, misafirlerin çektiği fotoğrafları anında alır ve HD olarak saklayabilir. Misafirler birbirlerinin fotoğraflarını görmez.
 
 Gerçek bir düğünde kullanıldı. Bu repo, kişisel bilgileri çıkarılmış ve ayarlanabilir hale getirilmiş sürümüdür.
 
@@ -31,7 +31,7 @@ npm run dev
 | `VITE_EVENT_TITLE` | Başlık (ör. `Ayşe & Mehmet`) |
 | `VITE_EVENT_MESSAGE` | Karşılama metni |
 | `VITE_TELEGRAM_BOT_TOKEN` | BotFather'dan alınan bot anahtarı |
-| `VITE_TELEGRAM_CHAT_ID` | Fotoğrafların gideceği grubun kimliği |
+| `VITE_TELEGRAM_CHAT_ID` | Fotoğrafların gideceği özel grubun kimliği |
 
 Yayınlamak için: `npm run build && firebase deploy`
 
@@ -45,7 +45,7 @@ Planlanan iyileştirme: anahtarı tarayıcıdan tamamen çıkarıp yüklemeleri 
 
 ## 🇬🇧 English
 
-**Wedding Photo Drop** — guests scan a **QR code** on the table, pick photos on their phone and upload them. A **Telegram bot** posts each photo to the event group **in original quality**, so everyone in the group sees new photos in real time and can download them in HD.
+**Wedding Photo Drop** — guests scan a **QR code** on the table, pick photos on their phone and upload them. A **Telegram bot** sends each photo **in original quality** to a private group that only the couple can see, so they receive guests' photos in real time and keep them in HD. Guests don't see each other's uploads.
 
 Used at a real wedding; this repo is the cleaned-up, configurable version with personal details removed.
 
